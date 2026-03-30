@@ -8,7 +8,7 @@ namespace TDD_Inicio
 {
     public class Cliente
     {
-        public string Nome { get; set }
+        public string Nome { get; set; }
         public string EstadoUF { get; set; }
 
     }
