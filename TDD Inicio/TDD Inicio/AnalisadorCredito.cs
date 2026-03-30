@@ -3,46 +3,37 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using TDD_Inicio.Regras;
 
 namespace TDD_Inicio
 {
     public class AnalisadorCredito
     {
+        private readonly List<IRegraScore> _regras;
+        public AnalisadorCredito()
+        {
+            _regras = new List<IRegraScore>();
+
+            _regras.Add(new RegraSaldoMaiorQue5000());
+            _regras.Add(new RegraSaldoNegativo());
+            _regras.Add(new RegraEstadoSE());
+            _regras.Add(new RegraNomeCurto());
+            _regras.Add(new RegraSaldoZero());
+            _regras.Add(new RegraEstadoRJouSP());
+            _regras.Add(new RegraSaldoMaiorQue100_000());
+            _regras.Add(new RegraEstadoSC());
+            _regras.Add(new RegraEstadoNordeste());
+            _regras.Add(new RegraSaldoEntre1e500());
+        }
+
         public int Calcular(ContaBancaria conta)
         {
-            int score = 1000; // Ponto de partida
+            int score = 1000;
 
-            string[] estadosNordeste = { "MA", "PI", "CE", "RN", "PB", "PE", "AL", "SE", "BA" };
-
-            if (conta.Saldo > 5000)
-                score += 100;
-
-            if (conta.Saldo < 0)
-                score -= 200;
-
-            if (conta.Titular.EstadoUF == "SE")
-                score += 150;
-
-            if (conta.Titular.Nome.Length < 5)
-                score -= 50;
-
-            if (conta.Saldo == 0)
-                score -= 100;
-
-            if (conta.Titular.EstadoUF == "RJ" || conta.Titular.EstadoUF == "SP")
-                score -= 40;
-
-            if (conta.Saldo > 100000)
-                score += 300;
-
-            if (conta.Titular.EstadoUF == "SC")
-                score += 100;
-
-            if (estadosNordeste.Contains(conta.Titular.EstadoUF))
-                score += 40;
-
-            if (conta.Saldo >= 1 && conta.Saldo <= 500)
-                score += 10;
+            foreach (IRegraScore regra in _regras)
+            {
+                score += regra.Calcular(conta);
+            }
 
             return score;
         }

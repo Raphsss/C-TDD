@@ -1,22 +1,66 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\",
+  "WorkspaceRootPath": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\tdd inicio\\tdd inicio\\analisadorcredito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\analisadorcredito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\analisadorcredito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\tdd inicio\\tdd inicio\\contabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\contabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\contabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\tdd inicio\\tdd inicio\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\iregrascore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\iregrascore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\tdd inicio\\tdd inicio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regrasaldozero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regrasaldozero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regrasaldonegativo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regrasaldonegativo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regrasaldomaiorque5000.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regrasaldomaiorque5000.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regrasaldomaiorque100_000.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regrasaldomaiorque100_000.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regrasaldoentre1e500.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regrasaldoentre1e500.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regranomecurto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regranomecurto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regraestadose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regraestadose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regraestadosc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regraestadosc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regraestadorjousp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regraestadorjousp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\regras\\regraestadonordeste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\regras\\regraestadonordeste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|c:\\users\\administrador\\documents\\repos\\c-tdd\\tdd inicio\\tdd inicio\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F3955E-4E25-4C0E-9C17-F56D3F17F1EF}|TDD Inicio\\TDD Inicio.csproj|solutionrelative:tdd inicio\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,59 +70,205 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:764764211:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegraSaldoMaiorQue100_000.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoMaiorQue100_000.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraSaldoMaiorQue100_000.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoMaiorQue100_000.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraSaldoMaiorQue100_000.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:36:23.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegraSaldoMaiorQue5000.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoMaiorQue5000.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraSaldoMaiorQue5000.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoMaiorQue5000.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraSaldoMaiorQue5000.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:28:03.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegraSaldoNegativo.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoNegativo.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraSaldoNegativo.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoNegativo.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraSaldoNegativo.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:32:29.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegraSaldoZero.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoZero.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraSaldoZero.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoZero.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraSaldoZero.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:34:41.367Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "AnalisadorCredito.cs",
-              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\TDD Inicio\\AnalisadorCredito.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\AnalisadorCredito.cs",
               "RelativeDocumentMoniker": "TDD Inicio\\AnalisadorCredito.cs",
-              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\TDD Inicio\\AnalisadorCredito.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\AnalisadorCredito.cs",
               "RelativeToolTip": "TDD Inicio\\AnalisadorCredito.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAgwCAAAAAcAAAAAAAAAA==",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAgwB4AAAAbAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-30T17:53:33.35Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Program.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Program.cs",
+              "RelativeToolTip": "TDD Inicio\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:49:02.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IRegraScore.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\IRegraScore.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\IRegraScore.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\IRegraScore.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\IRegraScore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAgAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:41:00.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "ContaBancaria.cs",
-              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\TDD Inicio\\ContaBancaria.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\ContaBancaria.cs",
               "RelativeDocumentMoniker": "TDD Inicio\\ContaBancaria.cs",
-              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\TDD Inicio\\ContaBancaria.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\ContaBancaria.cs",
               "RelativeToolTip": "TDD Inicio\\ContaBancaria.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-30T17:51:16.135Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Cliente.cs",
-              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\TDD Inicio\\Cliente.cs",
-              "RelativeDocumentMoniker": "TDD Inicio\\Cliente.cs",
-              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\TDD Inicio\\Cliente.cs",
-              "RelativeToolTip": "TDD Inicio\\Cliente.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "RegraSaldoEntre1e500.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoEntre1e500.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraSaldoEntre1e500.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraSaldoEntre1e500.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraSaldoEntre1e500.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAzAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T17:50:41.763Z",
+              "WhenOpened": "2026-03-30T18:38:41.978Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\TDD Inicio\\Program.cs",
-              "RelativeDocumentMoniker": "TDD Inicio\\Program.cs",
-              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\TDD Inicio\\TDD Inicio\\Program.cs",
-              "RelativeToolTip": "TDD Inicio\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "RegraNomeCurto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraNomeCurto.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraNomeCurto.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraNomeCurto.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraNomeCurto.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAtAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T17:49:02.55Z",
+              "WhenOpened": "2026-03-30T18:34:13.415Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegraEstadoSE.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraEstadoSE.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraEstadoSE.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraEstadoSE.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraEstadoSE.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:33:14.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegraEstadoSC.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraEstadoSC.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraEstadoSC.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraEstadoSC.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraEstadoSC.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:37:31.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegraEstadoRJouSP.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraEstadoRJouSP.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraEstadoRJouSP.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraEstadoRJouSP.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraEstadoRJouSP.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAgAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:35:19.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegraEstadoNordeste.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraEstadoNordeste.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Regras\\RegraEstadoNordeste.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Regras\\RegraEstadoNordeste.cs",
+              "RelativeToolTip": "TDD Inicio\\Regras\\RegraEstadoNordeste.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:37:59.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Cliente.cs",
+              "RelativeDocumentMoniker": "TDD Inicio\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Documents\\Repos\\C-TDD\\TDD Inicio\\TDD Inicio\\Cliente.cs",
+              "RelativeToolTip": "TDD Inicio\\Cliente.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:50:41.763Z"
             }
           ]
         }
